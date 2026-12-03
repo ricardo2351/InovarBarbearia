@@ -1,0 +1,125 @@
+/* 
+    Estilo da pagina Home
+    Created on : 7 de jul de 2026, 13:07:29
+    Author     : 17891291683
+*/
+
+.hero {
+    background: linear-gradient(135deg, #1a1a1a 0%, #333333 100%);
+    color: #ffffff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero-conteudo {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.hero-logo {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #ffffff;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    color: #ffffff;
+    font-size: 32px;
+    margin: 0 0 10px 0;
+}
+
+.hero-subtitulo {
+    font-size: 16px;
+    color: #cccccc;
+    margin: 0 0 26px 0;
+}
+
+.botao-hero {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #1a1a1a;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 12px 28px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.botao-hero:hover {
+    background-color: #cccccc;
+}
+
+.secao-destaques {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card-destaque {
+    background-color: #fafafa;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 22px;
+    text-align: center;
+}
+
+.card-destaque h3 {
+    margin: 0 0 10px 0;
+    font-size: 16px;
+    color: #333333;
+}
+
+.card-destaque p {
+    margin: 0;
+    font-size: 13px;
+    color: #666666;
+    line-height: 1.5;
+}
+
+.secao-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.info-bloco h2 {
+    font-size: 18px;
+    color: #333333;
+    margin: 0 0 14px 0;
+}
+
+.lista-horario {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.lista-horario li {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 14px;
+}
+
+.lista-horario li span:first-child {
+    font-weight: bold;
+    color: #444444;
+}
+
+.info-bloco p {
+    font-size: 14px;
+    color: #555555;
+    line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+    .secao-destaques,
+    .secao-info {
+        grid-template-columns: 1fr;
+    }
+}

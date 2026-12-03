@@ -1,0 +1,170 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/*
+    Created on : 12 de mar de 2026, 13:18:19
+    Author     : 17891291683
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f2f2f2;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 14px 20px;
+    background-color: #333;
+}
+nav ul li {
+    display: inline;
+    margin-right: 18px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+nav ul li a:hover {
+    color: #ccc;
+}
+
+
+.container {
+  max-width: 1250px;      
+  margin: 24px auto;
+  background-color: #ffffff;
+  padding: 24px 32px;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  overflow: hidden;       
+}
+
+h1 {
+    font-size: 22px;
+    margin: 0 0 20px 0;
+    color: #333;
+}
+
+h2 {
+    font-size: 15px;
+    font-weight: normal;
+    color: #666;
+    margin: 16px 0;
+}
+
+
+form p {
+    display: flex;
+    align-items: center;
+    margin: 0 0 12px 0;
+}
+
+form p label {
+    width: 170px;
+    min-width: 170px;
+    font-weight: bold;
+    font-size: 13px;
+    color: #444;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="number"],
+input[type="email"],
+textarea,
+select {
+    width: 280px;
+    padding: 7px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fafafa;
+    font-size: 14px;
+    font-family: inherit;
+    color: #333;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus,
+input[type="number"]:focus,
+input[type="email"]:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #999;
+    background-color: #ffffff;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input[type="submit"],
+button {
+    background-color: #333;
+    color: #ffffff;
+    border: none;
+    padding: 9px 20px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+
+    margin-bottom: 8px; 
+}
+
+input[type="submit"]:hover,
+button:hover {
+    background-color: #555;
+}
+
+
+.table-responsive {
+    overflow-x: auto;
+    width: 100%;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+    font-size: 13px;
+ 
+    min-width: 800px; 
+}
+
+table th,
+table td {
+    padding: 9px 10px;
+    border: 1px solid #e0e0e0;
+    text-align: left;
+}
+
+table th {
+    background-color: #f7f7f7;
+    color: #444;
+}
+
+table tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+table td form {
+    display: inline;
+}
+.obrigatorio {
+  color: #ff0000;
+  margin-left: 2px;
+}
+
+ 
+
